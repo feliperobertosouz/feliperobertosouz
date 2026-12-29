@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="150" viewBox="0 0 880 150" role="img" aria-labelledby="title desc">
+<title id="title">Felipe Roberto</title><desc id="desc">Desenvolvedor de software, backend e integração de sistemas</desc>
+<rect width="880" height="150" rx="12" fill="#FFFFFF"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="20" y="69" fill="#1F2328" font-size="48" font-weight="700" letter-spacing="-1.4">Felipe Roberto</text>
+<text x="22" y="99" fill="#59636E" font-size="20">Desenvolvedor de software</text>
+<text x="22" y="123" fill="#59636E" font-size="15">Backend · Full Stack · Integração de sistemas</text>
+</g>
+<g fill="none" stroke-linecap="round" stroke-width="1.5">
+<path d="M567 75H625M650 62L708 26H748M650 88L708 124H748M655 75H805" stroke="#D1D9E0"/>
+<path d="M568 75H625M650 62L708 26H748" stroke="#087E87"/>
+<path d="M650 88L708 124H748M655 75H805" stroke="#6554B1"/>
+<rect x="625" y="53" width="44" height="44" rx="10" fill="#FFFFFF" stroke="#087E87"/>
+<path d="M639 68L632 75L639 82M655 68L662 75L655 82M650 66L644 84" stroke="#087E87"/>
+<circle cx="568" cy="75" r="4" fill="#087E87" stroke="none"/>
+<rect x="748" y="15" width="40" height="22" rx="5" fill="#FFFFFF" stroke="#087E87"/>
+<path d="M756 23H780M756 29H771" stroke="#087E87"/>
+<rect x="748" y="113" width="40" height="22" rx="5" fill="#FFFFFF" stroke="#6554B1"/>
+<path d="M756 121H780M756 127H771" stroke="#6554B1"/>
+<circle cx="823" cy="75" r="17" fill="#FFFFFF" stroke="#6554B1"/>
+<path d="M817 75H829M823 69V81" stroke="#6554B1"/>
+</g></svg>

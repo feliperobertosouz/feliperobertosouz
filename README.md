@@ -1,216 +1,66 @@
-## Hello! 👋🏻 I'm Felipe Roberto 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-banner.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/header-light.svg">
+  <img alt="Felipe Roberto — Desenvolvedor de software | Backend, Full Stack e Integração de sistemas" src="assets/profile/header-light.svg" width="100%">
+</picture>
 
-<div>
-  </a>
-  <a href="https://github.com/feliperobertosouz" target="_blank">
-    <img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
-  </a>
-  <!-- <a href="" target="_blank">
-    <img src=https://img.shields.io/badge/twitter-%2300acee.svg?&style=for-the-badge&logo=twitter&logoColor=white alt=twitter style="margin-bottom: 5px;" />
-  </a> -->
-</div>
+Programo desde 2019 e atuo com desenvolvimento de software, principalmente em **backend, APIs e integração de sistemas**. Minha trajetória começou no curso técnico de Desenvolvimento de Sistemas e passou pela formação em ADS e Engenharia na FACENS.
 
+Gosto de entender como diferentes serviços se comunicam, organizar arquiteturas e transformar problemas reais em soluções que sejam confiáveis e fáceis de manter. No tempo livre, exploro plugins para Minecraft, jogos e inteligência artificial aplicada ao desenvolvimento.
 
-<!-- <div>
-  <a href="https://github.com/feliperobertosouz" target="_blank">
-    <img src="https://img.shields.io/github/followers/paulosalvatore?style=social" alt="GitHub Stars" style="margin-bottom: 5px;" />
-  </a>
-  <a href="https://github.com/feliperobertosouz" target="_blank">
-    <img src="https://img.shields.io/github/stars/paulosalvatore?style=social" alt="GitHub Stars" style="margin-bottom: 5px;" />
-  </a>
-</div> -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/stack-light.svg">
+  <img alt="Backend e APIs: C#, .NET, Java e Node.js. Frontend: React, TypeScript, JavaScript e Redux. Dados e mensageria: PostgreSQL, SQL Server, Redis e RabbitMQ. Infraestrutura e DevOps: Docker, Azure, Git e Linux." src="assets/profile/stack-light.svg" width="100%">
+</picture>
 
-<!-- BIO:START -->
+Também trabalho com **Entity Framework Core, Dapper, SignalR, WebSockets e IIS**.
 
-### Who am I?
+## Projetos
 
-<!-- <details>
-<summary><small>EN-US</small></summary>
-
-
-
-</details> -->
-
-<details open>
-<summary><small>PT-BR</small></summary>
-
-
-🧑‍💻 Programador desde 2019, entrei no mundo da programação a partir do curso técnico da etec e la descobri o meu gosto de programar e lógica. Em meu tempo livre estou sempre atrás de programar algo dentro de algum jogo para me divertir e trazer ideias minhas a realidade.
-
-🙏🏼Sempre ajudando os outros, além de gostar de ver os outros felizes também acabo aprendendo muito mais ensinando e ajudando do que apenas estudando.
-
-
-☕☕ Viciado em programação Java e Orientada a Objetos
-
-🦆 Programador Skript, aberto a comissões de Plugins de servidor minecraft java
-
-Fique a vontade para me chamar no discord
-
-siegfek
-
-</details>
-
-<!-- BIO:END -->
-
-
-<!-- SKILLSET:START -->
-
-## Technologies & Tools
-As tecnologias aqui listadas podem ser tanto tecnologias que eu entendo bem ou tenho um conhecimento basico
 <table>
-
 <tr>
-<td align="center" width="50%" valign="top">
-
-### Frontend
-
-<img style="margin: 10px" src="assets/html5.svg" alt="HTML5" title="HTML5" height="50" />
-<img style="margin: 10px" src="assets/css3.svg" alt="CSS3" title="CSS3" height="50" />
-<img style="margin: 10px" src="assets/javascript.svg" alt="JavaScript" title="JavaScript" height="50" />
-<img style="margin: 10px" src="assets/typescript.svg" alt="TypeScript" title="TypeScript" height="50" />
-<img style="margin: 10px" src="assets/nodejs.svg" alt="Node.js" title="Node.js" height="50" />
-<img style="margin: 10px" src="assets/reactjs.svg" alt="React" title="React" height="50" />
-<img style="margin: 10px" src="assets/webpack.svg" alt="Webpack" title="Webpack" height="50" />
-
-</td>
-<td align="center" valign="top">
-
-<!-- ### Games
-
-<img style="margin: 10px" src="assets/unity.svg" alt="Unity" title="Unity" height="50" /> 
-<img style="margin: 10px" src="assets/csharp.svg" alt="C#" title="C#" height="50" />
-<img style="margin: 10px" src="assets/photoshop.svg" alt="Photoshop" title="Photoshop" height="50" /> -->
-### Backend
-
-<img style="margin: 10px" src="assets/nodejs.svg" alt="Node.js" title="Node.js" height="50" />
-<img style="margin: 10px" src="assets/javascript.svg" alt="JavaScript" title="JavaScript" height="50" />
-<img style="margin: 10px" src="assets/typescript.svg" alt="TypeScript" title="TypeScript" height="50" />
-<img style="margin: 10px" src="assets/java.svg" alt="Java" title="Java" height="50" />
-<img style="margin: 10px" src="assets/php.svg" alt="PHP" title="PHP" height="50" />
-<img style="margin: 10px" src="assets/xampp.svg" alt="XAMPP" title="XAMPP" height="50" />
-<img style="margin: 10px" src="assets/python.svg" alt="Python" title="Python" height="50" />
+<td width="48%" valign="middle"><a href="https://github.com/feliperobertosouz/SIISVisor"><img src="assets/profile/siisvisor.svg" alt="Ilustração conceitual de SIISVisor" width="100%"></a></td>
+<td valign="middle">
+<h3><a href="https://github.com/feliperobertosouz/SIISVisor">SIISVisor</a></h3>
+<p>Projeto independente voltado ao monitoramento de APIs e serviços, com uma API própria e estrutura organizada em camadas.</p>
+<p><strong>C# · .NET · DDD</strong></p>
+<a href="https://github.com/feliperobertosouz/SIISVisor">Ver repositório →</a>
 </td>
 </tr>
-
 <tr>
-<td align="center" valign="top">
-
-### Database
-
-<img style="margin: 10px" src="assets/mariadb.svg" alt="Maria DB" title="Maria DB" height="50" />
-<img style="margin: 10px" src="assets/mysql.svg" alt="MySQL" title="MySQL" height="50" />
-<img style="margin: 10px" src="assets/mongodb.svg" alt="MongoDB" title="MongoDB" height="50" />
-<img style="margin: 10px" src="assets/firebase.svg" alt="Firebase" title="Firebase" height="50" />
-
-
-</td>
-<td align="center" valign="top">
-
-
-### Cloud & DevOps
-
-<img style="margin: 10px" src="assets/aws.svg" alt="AWS" title="AWS" height="50" />
-<img style="margin: 10px" src="assets/git.svg" alt="Git" title="Git" height="50" />
-<img style="margin: 10px" src="assets/docker.svg" alt="Docker" title="Docker" height="50" />
-<img style="margin: 10px" src="assets/linux.svg" alt="Linux" title="Linux" height="50" />
-
-
-
+<td width="48%" valign="middle"><a href="https://github.com/feliperobertosouz/ReportCreator"><img src="assets/profile/reportcreator.svg" alt="Ilustração conceitual de ReportCreator" width="100%"></a></td>
+<td valign="middle">
+<h3><a href="https://github.com/feliperobertosouz/ReportCreator">ReportCreator</a></h3>
+<p>Projeto voltado à criação de relatórios, explorando a separação entre API, aplicação, domínio e infraestrutura.</p>
+<p><strong>C# · .NET · Arquitetura em camadas</strong></p>
+<a href="https://github.com/feliperobertosouz/ReportCreator">Ver repositório →</a>
 </td>
 </tr>
-
 <tr>
-<td align="center" valign="top">
-
-<!-- ### Mobile
-
-<img style="margin: 10px" src="assets/android.svg" alt="Android" title="Android" height="50" />
-<img style="margin: 10px" src="assets/kotlin.svg" alt="Kotlin" title="Kotlin" height="50" />
-<img style="margin: 10px" src="assets/java.svg" alt="Java" title="Java" height="50" />
-<img style="margin: 10px" src="assets/reactivex.svg" alt="ReactiveX" title="ReactiveX" height="50" /> -->
-
-</td>
-<td align="center" valign="top">
-
-
+<td width="48%" valign="middle"><a href="https://github.com/feliperobertosouz/SiegRecipesAPI"><img src="assets/profile/siegrecipes.svg" alt="Ilustração conceitual de SiegRecipesAPI" width="100%"></a></td>
+<td valign="middle">
+<h3><a href="https://github.com/feliperobertosouz/SiegRecipesAPI">SiegRecipesAPI</a></h3>
+<p>API e plugin para receitas personalizadas no Minecraft, com arquitetura modular para separar a API da implementação do plugin.</p>
+<p><strong>Java · Maven · Spigot</strong></p>
+<a href="https://github.com/feliperobertosouz/SiegRecipesAPI">Ver repositório →</a>
 </td>
 </tr>
-
-<tr>
-<td align="center" valign="top">
-
-### Hardware
-
-<img style="margin: 10px" src="assets/arduino.svg" alt="Arduino" title="Arduino" height="50" />
-<img style="margin: 10px" src="assets/cplusplus.svg" alt="C++" title="C++" height="50" />
-
-</td>
-<td align="center" valign="top">
-
-### AI
-
-<img style="margin: 10px" src="assets/python.svg" alt="Python" title="Python" height="50" />
-
-</td>
-</tr>
-
-<tr>
-<td align="center" valign="top">
-
-### Tools & IDEs
-<img style="margin: 10px" src="assets/github-desktop.svg" alt="GitHub Desktop" title="GitHub Desktop" height="50" />
-<img style="margin: 10px" src="assets/visual-studio-code.svg" alt="Visual Studio Code" title="Visual Studio Code" height="50" />
-<img style="margin: 10px" src="assets/jetbrains-pycharm.svg" alt="PyCharm" title="PyCharm" height="50" />
-<img style="margin: 10px" src="assets/jetbrains-intellij-idea.svg" alt="IntelliJ IDEA" title="IntelliJ IDEA" height="50" />
-<img style="margin: 10px" src="assets/visual-studio.svg" alt="Visual Studio" title="Visual Studio" height="50" />
-
-</td>
-<td align="center" valign="top">
-
-### Started with
-
-<img style="margin: 10px" src="assets/csharp.svg" alt="Lua" title="Csharp" height="50" />
-<img style="margin: 10px" src="assets/php.svg" alt="PHP" title="PHP" height="50" />
-<img style="margin: 10px" src="assets/xampp.svg" alt="XAMPP" title="XAMPP" height="50" />
-
-### Want to learn
-
-<img style="margin: 10px" src="assets/rust.svg" alt="Rust" title="Rust" height="50" />
-<img style="margin: 10px" src="assets/spring.svg" alt="spring" title="GraphQL" height="50" />
-<img style="margin: 10px" src="assets/kotlin.svg" alt="spring" title="kotlin" height="50" />
-
-</td>
-</tr>
-
 </table>
 
-<br/>
+*As ilustrações representam os conceitos dos projetos, não capturas de tela.*
 
-<!-- SKILLSET:END -->
+### Outros projetos
 
+- [Pizza API](https://github.com/feliperobertosouz/C-pizzaApi) — API de estudo com ASP.NET Core, Entity Framework Core, SQLite e Swagger.
+- [publicSkripts](https://github.com/feliperobertosouz/publicSkripts) — coleção de scripts e experimentos para servidores Minecraft.
 
-<!-- STATS:START -->
+[Explorar todos os repositórios →](https://github.com/feliperobertosouz?tab=repositories)
 
-<div align="center">
-    <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/?username=feliperobertosouz&theme=dracula&?theme=dark&show_icons=true%count_private=true&include_all_commits=true" alt="My stats" />
-</div>
-<div align="center">
-    <img src="https://github-readme-streak-stats.herokuapp.com?user=feliperobertosouz&theme=dracula" alt="My contributions" />
-</div>
-<div align="center">
-    <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=feliperobertosouz&show_icons=true&langs_count=10&layout=compact&theme=dracula&count_private=true&hide=shaderlab,rpc,glsl,hlsl,cmake,asp" alt="My most used languages" />
-</div>
+## Atualmente explorando
 
-<!-- STATS:END -->
+Arquitetura de software, sistemas distribuídos, IA aplicada com RAG e bancos vetoriais, e desenvolvimento de plugins para Minecraft.
 
-<br />
+**Discord:** `siegfek`
 
-<!-- CONTRIBUTION:START -->
-
-
-<!-- CONTRIBUTION:END -->
-
-
-<!-- VIEW-COUNT:START -->
-
-<!-- VIEW-COUNT:END -->
+<!-- Ícones adicionais: Devicon (https://github.com/devicons/devicon), licença MIT em assets/profile/DEVICON-LICENSE.txt. -->

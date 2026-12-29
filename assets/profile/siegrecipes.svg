@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="256" viewBox="0 0 480 256" role="img" aria-label="SiegRecipesAPI — módulos API e plugin">
+ <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#141D2C"/><stop offset="1" stop-color="#10151F"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#B8C9E4" stroke-opacity=".055"/></pattern></defs>
+ <rect width="480" height="256" rx="12" fill="url(#bg)"/><rect width="480" height="256" rx="12" fill="url(#grid)"/>
+ <rect x=".5" y=".5" width="479" height="255" rx="12" fill="none" stroke="#344052"/>
+ <g font-family="Arial, Helvetica, sans-serif">
+ <g transform="translate(24 47)"><rect width="158" height="158" rx="12" fill="#15291F" stroke="#70AA64"/>
+ <rect x="10" y="10" width="43" height="43" rx="4" fill="#20392A" stroke="#52765C"/><rect x="57" y="10" width="43" height="43" rx="4" fill="#20392A" stroke="#52765C"/><rect x="104" y="10" width="43" height="43" rx="4" fill="#20392A" stroke="#52765C"/><rect x="10" y="57" width="43" height="43" rx="4" fill="#20392A" stroke="#52765C"/><rect x="57" y="57" width="43" height="43" rx="4" fill="#20392A" stroke="#52765C"/><rect x="104" y="57" width="43" height="43" rx="4" fill="#20392A" stroke="#52765C"/><rect x="10" y="104" width="43" height="43" rx="4" fill="#20392A" stroke="#52765C"/><rect x="57" y="104" width="43" height="43" rx="4" fill="#20392A" stroke="#52765C"/><rect x="104" y="104" width="43" height="43" rx="4" fill="#20392A" stroke="#52765C"/>
+ <path d="M22 32L32 23L42 32L32 42Z M69 32L79 23L89 32L79 42Z M116 32L126 23L136 32L126 42Z" fill="#C2AD76"/>
+ <path d="M74 71H84V89H74ZM74 118H84V136H74Z" fill="#AF8052"/></g>
+ <path d="M182 126H229M332 103V148" stroke="#9BD87C" stroke-width="1.7" stroke-dasharray="4 4"/>
+ <rect x="244" y="60" width="176" height="48" rx="9" fill="#182332" stroke="#9BD87C" stroke-opacity=".8"/><text x="332" y="84" font-size="15" fill="#F0F4FA" text-anchor="middle" font-weight="600">API</text><text x="332" y="102" text-anchor="middle" font-size="11" fill="#9BAEC4">Módulo Java</text><rect x="244" y="148" width="176" height="48" rx="9" fill="#182332" stroke="#9BD87C" stroke-opacity=".8"/><text x="332" y="172" font-size="15" fill="#F0F4FA" text-anchor="middle" font-weight="600">Plugin</text><text x="332" y="190" text-anchor="middle" font-size="11" fill="#9BAEC4">Spigot</text>
+ </g><path d="M18 239H462" stroke="#344052"/><path d="M18 239H106" stroke="#9BD87C" stroke-width="2"/></svg>
