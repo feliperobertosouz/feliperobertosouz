@@ -1,86 +1,66 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-banner.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/header-light.svg">
+  <img alt="Felipe Roberto — Desenvolvedor de software | Backend, Full Stack e Integração de sistemas" src="assets/profile/header-light.svg" width="100%">
+</picture>
 
-<img src="assets/profile-banner.svg" alt="Felipe Roberto — Software Developer | Backend, Full Stack e Integração de Sistemas" width="100%">
+Programo desde 2019 e atuo com desenvolvimento de software, principalmente em **backend, APIs e integração de sistemas**. Minha trajetória começou no curso técnico de Desenvolvimento de Sistemas e passou pela formação em ADS e Engenharia na FACENS.
 
-**C# & .NET · React & TypeScript · Java**
+Gosto de entender como diferentes serviços se comunicam, organizar arquiteturas e transformar problemas reais em soluções que sejam confiáveis e fáceis de manter. No tempo livre, exploro plugins para Minecraft, jogos e inteligência artificial aplicada ao desenvolvimento.
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile/stack-light.svg">
+  <img alt="Backend e APIs: C#, .NET, Java e Node.js. Frontend: React, TypeScript, JavaScript e Redux. Dados e mensageria: PostgreSQL, SQL Server, Redis e RabbitMQ. Infraestrutura e DevOps: Docker, Azure, Git e Linux." src="assets/profile/stack-light.svg" width="100%">
+</picture>
 
-## Sobre mim
+Também trabalho com **Entity Framework Core, Dapper, SignalR, WebSockets e IIS**.
 
-Programo desde 2019, quando comecei no curso técnico de Desenvolvimento de Sistemas. Hoje atuo no desenvolvimento de aplicações, com foco em **backend, arquitetura de software e integração de sistemas**.
-
-Tenho experiência com APIs REST, aplicações web, bancos de dados relacionais, mensageria, processamento de dados e comunicação em tempo real. Gosto de transformar problemas reais em soluções confiáveis, organizadas e fáceis de manter.
-
-Também exploro desenvolvimento de plugins para Minecraft em Java, games, IoT e aplicações com inteligência artificial.
-
-- Formação em Análise e Desenvolvimento de Sistemas e trajetória acadêmica em Engenharia na FACENS.
-- Experiência em soluções de cidades inteligentes, mobilidade urbana e integração de serviços.
-- Interesse em arquitetura de software, boas práticas de desenvolvimento e tecnologias distribuídas.
-
-## Tecnologias
+## Projetos
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-**Backend & APIs**
-
-<img src="assets/csharp.svg" height="34" alt="C#" title="C#"> <img src="assets/java.svg" height="34" alt="Java" title="Java"> <img src="assets/nodejs.svg" height="34" alt="Node.js" title="Node.js">
-
-C# · ASP.NET Core · Entity Framework Core · Dapper · Java · Node.js
-
-</td>
-<td width="50%" valign="top">
-
-**Frontend**
-
-<img src="assets/reactjs.svg" height="34" alt="React" title="React"> <img src="assets/typescript.svg" height="34" alt="TypeScript" title="TypeScript"> <img src="assets/javascript.svg" height="34" alt="JavaScript" title="JavaScript">
-
-React · Redux · TypeScript · JavaScript
-
+<td width="48%" valign="middle"><a href="https://github.com/feliperobertosouz/SIISVisor"><img src="assets/profile/siisvisor.svg" alt="Ilustração conceitual de SIISVisor" width="100%"></a></td>
+<td valign="middle">
+<h3><a href="https://github.com/feliperobertosouz/SIISVisor">SIISVisor</a></h3>
+<p>Projeto independente voltado ao monitoramento de APIs e serviços, com uma API própria e estrutura organizada em camadas.</p>
+<p><strong>C# · .NET · DDD</strong></p>
+<a href="https://github.com/feliperobertosouz/SIISVisor">Ver repositório →</a>
 </td>
 </tr>
 <tr>
-<td valign="top">
-
-**Dados & Integrações**
-
-SQL Server · PostgreSQL · Redis · RabbitMQ · SignalR · WebSockets
-
+<td width="48%" valign="middle"><a href="https://github.com/feliperobertosouz/ReportCreator"><img src="assets/profile/reportcreator.svg" alt="Ilustração conceitual de ReportCreator" width="100%"></a></td>
+<td valign="middle">
+<h3><a href="https://github.com/feliperobertosouz/ReportCreator">ReportCreator</a></h3>
+<p>Projeto voltado à criação de relatórios, explorando a separação entre API, aplicação, domínio e infraestrutura.</p>
+<p><strong>C# · .NET · Arquitetura em camadas</strong></p>
+<a href="https://github.com/feliperobertosouz/ReportCreator">Ver repositório →</a>
 </td>
-<td valign="top">
-
-**Infraestrutura & Ferramentas**
-
-<img src="assets/docker.svg" height="34" alt="Docker" title="Docker"> <img src="assets/git.svg" height="34" alt="Git" title="Git"> <img src="assets/linux.svg" height="34" alt="Linux" title="Linux">
-
-Docker · Azure · IIS · Git · Linux
-
+</tr>
+<tr>
+<td width="48%" valign="middle"><a href="https://github.com/feliperobertosouz/SiegRecipesAPI"><img src="assets/profile/siegrecipes.svg" alt="Ilustração conceitual de SiegRecipesAPI" width="100%"></a></td>
+<td valign="middle">
+<h3><a href="https://github.com/feliperobertosouz/SiegRecipesAPI">SiegRecipesAPI</a></h3>
+<p>API e plugin para receitas personalizadas no Minecraft, com arquitetura modular para separar a API da implementação do plugin.</p>
+<p><strong>Java · Maven · Spigot</strong></p>
+<a href="https://github.com/feliperobertosouz/SiegRecipesAPI">Ver repositório →</a>
 </td>
 </tr>
 </table>
 
-## Projetos em destaque
+*As ilustrações representam os conceitos dos projetos, não capturas de tela.*
 
-| Projeto | Descrição |
-| :--- | :--- |
-| [SIISVisor](https://github.com/feliperobertosouz/SIISVisor) | Projeto independente de monitoramento de APIs e serviços, estruturado em camadas. <br> **C# · .NET · DDD** |
-| [ReportCreator](https://github.com/feliperobertosouz/ReportCreator) | Projeto voltado à criação de relatórios com separação entre API, aplicação, domínio e infraestrutura. <br> **C# · .NET · Arquitetura em camadas** |
-| [SiegRecipesAPI](https://github.com/feliperobertosouz/SiegRecipesAPI) | API e plugin para criação de receitas personalizadas no Minecraft, organizados em módulos. <br> **Java · Maven · Spigot** |
-| [Pizza API](https://github.com/feliperobertosouz/C-pizzaApi) | API de exemplo para praticar desenvolvimento backend com persistência e documentação de endpoints. <br> **ASP.NET Core · EF Core · SQLite · Swagger** |
-| [publicSkripts](https://github.com/feliperobertosouz/publicSkripts) | Coleção pública de scripts e experimentos para servidores Minecraft. <br> **Skript · Minecraft** |
+### Outros projetos
 
-[Explorar todos os meus repositórios →](https://github.com/feliperobertosouz?tab=repositories)
+- [Pizza API](https://github.com/feliperobertosouz/C-pizzaApi) — API de estudo com ASP.NET Core, Entity Framework Core, SQLite e Swagger.
+- [publicSkripts](https://github.com/feliperobertosouz/publicSkripts) — coleção de scripts e experimentos para servidores Minecraft.
 
-## O que estou explorando
+[Explorar todos os repositórios →](https://github.com/feliperobertosouz?tab=repositories)
 
-- Arquitetura e evolução de sistemas backend, com foco em manutenção e desempenho.
-- IA aplicada ao desenvolvimento, RAG, embeddings e bancos vetoriais.
-- Plugins e sistemas de gameplay para servidores Minecraft.
+## Atualmente explorando
 
-## Contato
-
-Fique à vontade para conversar sobre tecnologia, projetos e desenvolvimento.
+Arquitetura de software, sistemas distribuídos, IA aplicada com RAG e bancos vetoriais, e desenvolvimento de plugins para Minecraft.
 
 **Discord:** `siegfek`
+
+<!-- Ícones adicionais: Devicon (https://github.com/devicons/devicon), licença MIT em assets/profile/DEVICON-LICENSE.txt. -->
