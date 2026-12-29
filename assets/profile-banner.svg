@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">Felipe Roberto — Software Developer</title>
+  <desc id="desc">Dark navy banner with cyan and violet accents. Backend, full stack and systems integration.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101827"/><stop offset="1" stop-color="#171E36"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#45D6DA"/><stop offset="1" stop-color="#A99AF8"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 32V0H32" fill="none" stroke="#92A9D5" stroke-opacity=".075"/></pattern>
+  </defs>
+  <rect width="1280" height="320" rx="24" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="24" fill="url(#grid)"/>
+  <path d="M0 24Q0 0 24 0H1256Q1280 0 1280 24" fill="none" stroke="url(#accent)" stroke-width="4"/>
+  <g font-family="system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
+    <text x="74" y="78" font-size="21" letter-spacing="3" font-weight="650" fill="#78D5DF">SOFTWARE DEVELOPER</text>
+    <text x="70" y="153" font-size="68" font-weight="750" fill="#F7FAFF">Felipe Roberto</text>
+    <text x="74" y="205" font-size="27" fill="#CED9F1">Backend · Full Stack · Systems Integration</text>
+    <rect x="74" y="244" width="96" height="5" rx="2.5" fill="url(#accent)"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+    <path d="M990 95L929 160L990 225M1139 95L1200 160L1139 225" stroke="#5BD8DA" stroke-opacity=".8"/>
+    <path d="M1100 103L1029 217" stroke="#B7A8FF" stroke-width="4"/>
+    <circle cx="929" cy="160" r="5" fill="#5BD8DA" stroke="none"/>
+    <circle cx="1200" cy="160" r="5" fill="#5BD8DA" stroke="none"/>
+  </g>
+</svg>
